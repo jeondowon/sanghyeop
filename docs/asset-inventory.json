@@ -334,5 +334,40 @@
     "width": 2480,
     "height": 3508,
     "displayId": 48
+  },
+  {
+    "id": 49,
+    "source": "작품이미지/365 Healing Clinic 1.jpg",
+    "width": 3840,
+    "height": 2160,
+    "displayId": 49
+  },
+  {
+    "id": 50,
+    "source": "작품이미지/365 Healing Clinic 2.jpg",
+    "width": 3840,
+    "height": 2160,
+    "displayId": 50
+  },
+  {
+    "id": 51,
+    "source": "작품이미지/365 Healing Clinic 3.jpg",
+    "width": 3840,
+    "height": 2160,
+    "displayId": 51
+  },
+  {
+    "id": 52,
+    "source": "작품이미지/365 Healing Clinic 4.jpg",
+    "width": 3840,
+    "height": 2160,
+    "displayId": 52
+  },
+  {
+    "id": 53,
+    "source": "작품이미지/365 Healing Clinic 5.jpg",
+    "width": 3840,
+    "height": 2160,
+    "displayId": 53
   }
 ]

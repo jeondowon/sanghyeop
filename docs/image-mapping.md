@@ -15,6 +15,7 @@ Source: `presentation.pdf` (8 pages) and the 48 files in `작품이미지/`. All
 | FANTASY WARRIOR | 7 | `IMG_0316.jpeg`<br>`IMG_0315.jpg`<br>`IMG_1584.png`<br>`IMG_0274.png` |
 | DEMON OF THE BATTLEFIELD | 8 | `불꽃여자.png` |
 | IMAGE EXPERIMENTATION | 8 | `포토샵 연습.jpg` |
+| REDESIGN OF THE 365 HEALING CLINIC WEBSITE (Stage 13) | Not in PDF | `365 Healing Clinic 1.jpg`<br>`365 Healing Clinic 2.jpg`<br>`365 Healing Clinic 3.jpg`<br>`365 Healing Clinic 4.jpg`<br>`365 Healing Clinic 5.jpg` |
 | OTHER WORKS | Not in PDF | `IMG_0432.png`<br>`IMG_0179.png`<br>`19DA86F8-A35B-4D2B-82AC-260D59301519.jpeg`<br>`11.jpeg`<br>`적색.jpg`<br>`도록용 1.jpg`<br>`도록용 2.jpg`<br>`표지앞면.jpg`<br>`85114.jpg`<br>`무제-112.jpg`<br>`무제-113.jpg`<br>`무제-114.jpg`<br>`무제-115.jpg`<br>`무제-117.jpg`<br>`무제-118.jpg`<br>`무제-119.jpg`<br>`무제-120.jpg`<br>`무제-121.jpg`<br>`무제-154.jpg`<br>`무제-155.jpg`<br>`무제-180.jpg`<br>`ChatGPT Image 2026년 9월 10일 오후 06_18_25.png`<br>`ChatGPT Image 2026년 9월 10일 오후 06_25_44.png` |
 
 ## Repeated Artwork
@@ -83,3 +84,7 @@ Stage 10 artwork regrouping: at the user’s request, AI expression sheets **12 
 ## Stage 11 magnifier revision
 
 `stages/11-style-revision-04/` retains Stage 10’s 24 artwork assignments and AI labels, without the portrait. The 51 predefined SVG detail views and fullscreen lightbox are removed only in Stage 11. Each of the 17 non-AI galleries displays a single artwork; the AI gallery retains its seven distinct images. A 3× inline magnifier uses the existing high-resolution WebP display assets, with pointer, touch, and keyboard controls. No artwork files are deleted or changed; earlier stages retain their detail views and lightboxes.
+
+## Stage 13 web design addition
+
+`stages/13-web-design/` copies Stage 12 and adds **REDESIGN OF THE 365 HEALING CLINIC WEBSITE** (2026) immediately before OTHER WORKS. The user supplied five 3840×2160 web design screens and a description by email; the originals are stored as `작품이미지/365 Healing Clinic 1–5.jpg` and recorded as IDs **49–53**. One gallery shows them in order: before/after comparison (49), main page (50), examination guide (51), clinic hours (52), and internal medicine guide (53). The description was rewritten in the portfolio's noun-ending style without changing its content. Stage 12 and all earlier assets are unchanged. The inventory now records 53 source files.
